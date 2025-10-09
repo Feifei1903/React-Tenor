@@ -1,0 +1,11 @@
+.search{
+    margin-bottom: 20px;
+    display:flex;
+    justify-content: flex-end;
+}
+
+.badge{
+    
+     display:flex;
+    justify-content: flex-end;
+}
